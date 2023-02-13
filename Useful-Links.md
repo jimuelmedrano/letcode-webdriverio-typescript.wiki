@@ -18,4 +18,4 @@ Youtube Tutorial: [WebdriverIO with TypeScript and BDD Framework](https://www.yo
 [XPath query to get nth instance of an element](https://stackoverflow.com/questions/4007413/xpath-query-to-get-nth-instance-of-an-element)
 
 # Wdio v7 drag and drop
-[Perform Actions]https://github.com/jlipps/simple-wd-spec#perform-actions
+[WDIO Perform Actions](https://github.com/jlipps/simple-wd-spec#perform-actions)
