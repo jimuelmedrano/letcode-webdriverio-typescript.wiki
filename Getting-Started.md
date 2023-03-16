@@ -78,7 +78,7 @@ After putting the tag in the feature file, create a new command to run the tagge
 
 now try running the tagged feature by running `npm run sampletag`
 
-## Development Flow
+# Development Flow
 Development flow for webdriverio typescript will be the following order:
 1. Prepare test case (Jira test ticket or similar)
 2. Create new github branch
@@ -91,3 +91,16 @@ Development flow for webdriverio typescript will be the following order:
 9. Create functions in the page object to execute command
 10. Call the functions in the step-definition file
 11. Run the code 
+
+# Setting Up Headless and Log Level
+Headless setup is needed to test the script without opening a browser. This will be useful for large scale tests like regression.
+Log level is also needed to be added in the environment variables as we might need different log levels depending on test runs (local or CI).
+
+To setup the headless option, first we need to add the headless variable in the environment file. Its default value will be **N** which means the test will open a browser every run.
+![image](https://user-images.githubusercontent.com/42688255/225624067-e1ebe5bc-3941-40e6-bb43-ee54328200b7.png)
+
+Next is to add the constant variable in the _wdio.conf.ts_ file to instantiate the variable every run.
+![image](https://user-images.githubusercontent.com/42688255/225625383-9fa8614e-788a-4ed7-8a2f-577a1e8dda3d.png)
+
+Then add the following code in the capabilities:
+
