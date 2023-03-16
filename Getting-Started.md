@@ -131,5 +131,6 @@ Then add the constant to the wdio.conf.ts
 ![image](https://user-images.githubusercontent.com/42688255/225626999-47ddb1ce-e897-4036-8e37-0d429a233c8b.png)
 
 And just change the log level to the variable
-![image](https://user-images.githubusercontent.com/42688255/225629684-aabe0439-33ea-40ca-be16-c7a38b250104.png)
+![image](https://user-images.githubusercontent.com/42688255/225630017-31dd524d-5933-4a18-8759-8af8dfb0dcd8.png)
+
 
