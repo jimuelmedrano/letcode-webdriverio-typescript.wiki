@@ -92,9 +92,8 @@ Development flow for webdriverio typescript will be the following order:
 10. Call the functions in the step-definition file
 11. Run the code 
 
-# Setting Up Headless and Log Level
+# Setting Up Headless Option
 Headless setup is needed to test the script without opening a browser. This will be useful for large scale tests like regression.
-Log level is also needed to be added in the environment variables as we might need different log levels depending on test runs (local or CI).
 
 To setup the headless option, first we need to add the headless variable in the environment file. Its default value will be **N** which means the test will open a browser every run.
 ![image](https://user-images.githubusercontent.com/42688255/225624067-e1ebe5bc-3941-40e6-bb43-ee54328200b7.png)
@@ -120,3 +119,16 @@ Then add the following code in the capabilities:
             pageLoad: 20000,
             script: 30000
         }
+
+# Setting Up Log Level
+Log level is also needed to be added in the environment variables as we might need different log levels depending on test runs (local or CI).
+
+To setup the log level, add the DEBUG variable in the .env file. the default value will be **Y** which means that the log level will be DEBUG
+if we set the value to **N** then the log level should be ERROR to minimize the logs to just errors and spec result.
+![image](https://user-images.githubusercontent.com/42688255/225626830-eec206fa-f030-41dc-90d8-091a51234326.png)
+
+Then add the constant to the wdio.conf.ts
+![image](https://user-images.githubusercontent.com/42688255/225626999-47ddb1ce-e897-4036-8e37-0d429a233c8b.png)
+
+And just change the log level to the variable
+![image](https://user-images.githubusercontent.com/42688255/225627518-676f9052-0202-48d6-b448-8841a2d4aeeb.png)
