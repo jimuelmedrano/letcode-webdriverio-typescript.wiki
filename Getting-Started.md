@@ -99,7 +99,7 @@ To setup the headless option, first we need to add the headless variable in the 
 ![image](https://user-images.githubusercontent.com/42688255/225624067-e1ebe5bc-3941-40e6-bb43-ee54328200b7.png)
 
 Next is to add the constant variable in the _wdio.conf.ts_ file to instantiate the variable every run.
-![image](https://user-images.githubusercontent.com/42688255/225625383-9fa8614e-788a-4ed7-8a2f-577a1e8dda3d.png)
+![image](https://user-images.githubusercontent.com/42688255/225629735-bb83666a-f237-4b37-9f65-66f62d3a000b.png)
 
 Then add the following code in the capabilities:
 
@@ -131,4 +131,5 @@ Then add the constant to the wdio.conf.ts
 ![image](https://user-images.githubusercontent.com/42688255/225626999-47ddb1ce-e897-4036-8e37-0d429a233c8b.png)
 
 And just change the log level to the variable
-![image](https://user-images.githubusercontent.com/42688255/225627518-676f9052-0202-48d6-b448-8841a2d4aeeb.png)
+![image](https://user-images.githubusercontent.com/42688255/225629684-aabe0439-33ea-40ca-be16-c7a38b250104.png)
+
