@@ -104,3 +104,19 @@ Next is to add the constant variable in the _wdio.conf.ts_ file to instantiate t
 
 Then add the following code in the capabilities:
 
+        browserName: 'chrome',
+        "goog:chromeOptions": {
+            args: HEADLESS === 'Y' ? [
+                "--disabled-web-security", 
+                "--headless", 
+                "--disable-dev-shm-usage",
+                "--no-sandbox",
+                "--window-size=1920,1080"
+            ] : []
+        },
+        acceptInsecureCerts: true,
+        timeouts: {
+            implicit: 10000,
+            pageLoad: 20000,
+            script: 30000
+        }
